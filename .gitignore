@@ -48,3 +48,10 @@ node_modules/
 web/public/game-data/
 web/test-results/
 web/playwright-report/
+
+# Secrets and credentials - never commit
+.env
+.env.*
+secrets/
+*.pem
+*.key
